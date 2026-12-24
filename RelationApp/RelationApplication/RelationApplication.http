@@ -1,0 +1,11 @@
+@RelationApplication_HostAddress = http://localhost:5076
+
+GET {{RelationApplication_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RelationApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
