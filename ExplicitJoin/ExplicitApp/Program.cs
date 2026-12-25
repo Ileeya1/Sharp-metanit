@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
 
-WebApplication app = builder.Build();           
+WebApplication app = builder.Build();         
 
 using (ApplicationContext db = new ApplicationContext())
 {
