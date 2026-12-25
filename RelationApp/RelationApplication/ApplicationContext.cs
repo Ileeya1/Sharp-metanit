@@ -19,5 +19,11 @@ public class ApplicationContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<User>()
+            .HasOne(u => u.Company)
+            .WithMany(c => c.Users)
+            .HasForeignKey(u => u.CompanyName)
+            .HasPrincipalKey(c => c.Name)
+            .OnDelete(DeleteBehavior.Restrict);
     }
 }
