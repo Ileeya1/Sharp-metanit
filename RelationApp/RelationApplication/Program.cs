@@ -5,10 +5,10 @@ using (ApplicationContext db = new ApplicationContext())
     db.Companies.AddRange(company1, company2);  // добавление компаний
     db.SaveChanges();
  
-    User user1 = new User { Name = "Tom", CompanyId = company1.Id };
-    User user2 = new User { Name = "Bob", CompanyId = company1.Id };
-    User user3 = new User { Name = "Sam", CompanyId = company2.Id };
- 
+    User user1 = new User { Name = "Tom", CompanyName = company1.Name };
+    User user2 = new User { Name = "Bob", CompanyName = company1.Name };
+    User user3 = new User { Name = "Sam", CompanyName = company2.Name };
+    
     db.Users.AddRange(user1, user2, user3);     // добавление пользователей
     db.SaveChanges();
  
